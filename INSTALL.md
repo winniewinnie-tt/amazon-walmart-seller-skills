@@ -3,7 +3,7 @@
 每个 ZIP 根目录只包含一个 Skill。
 
 ```bash
-unzip Sorftime-Skill-<skill-name>-2026.12.08-guarded.zip
+unzip Sorftime-Skill-<skill-name>-2026.12.08.zip
 mkdir -p ~/.codex/skills
 cp -R <skill-name> ~/.codex/skills/
 ```

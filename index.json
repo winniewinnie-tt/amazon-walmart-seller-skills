@@ -1,5 +1,5 @@
 {
-  "release": "2026.12.08-guarded",
+  "release": "2026.12.08",
   "contact": "Winnie 19112120817（微信同号）",
   "skills": [
     {
@@ -10,10 +10,10 @@
       "dependencies": "",
       "description": "Sorftime product-data CLI/API/MCP support: 136 endpoints for Amazon, Shopee, Walmart, 1688, Temu, TikTok and Reddit/Quora social listening. Use for installing/configuring sorftime-cli, calling sorftime api, pulling Best Seller/monthly sales/reviews/ads/keywords, realtime keyword SERP, monitoring subscriptions, scheduled pulls, cross-platform price comparison, and debugging endpoint parameters, fields, types, auth or response errors. Trigger even without the Sorftime name when the user wants to query or batch-query marketplace data by ASIN, nodeId or keyword. Do not use for general e-commerce strategy or analytics unrelated to Sorftime data.",
       "description_short": "Sorftime CLI/API 取数与多平台数据查询底座。",
-      "archive": "Sorftime-Skill-sorftime-data-cli-2026.12.08-guarded.zip",
-      "size": 178325,
-      "sha256": "552832e34b6c85f0a9270d79ae8bdc330e35f1043b8110fa7bd4f4172a3f8f2a",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-sorftime-data-cli-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-sorftime-data-cli-2026.12.08.zip",
+      "size": 177991,
+      "sha256": "9cdd145a4ade32d0e728a33de6d9737c400c2f10430c980a5b11cef0fd8d059f",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-sorftime-data-cli-2026.12.08.zip"
     },
     {
       "name": "sorftime-seller-agent",
@@ -23,10 +23,10 @@
       "dependencies": "",
       "description": "Sorftime 卖家助手 —— 跨境电商数据分析与选品智能体，面向 Amazon、Walmart、TikTok Shop、1688、Shopee、TEMU 六大平台卖家（另含 Reddit 社媒舆情查询）。覆盖选品、竞品分析、关键词优化、利润测算、ASIN 深度拆解、蓝海发现、市场情报、隐赚指数等。将任意接入 MCP 的 AI agent（Claude Code、Cursor、WorkBuddy、OpenClaw 等）变成 Sorftime 市场情报专家，按卖家阶段（新手/成长/专业）自动适配输出。 / Sorftime Seller Agent — cross-border e-commerce data analysis & product sourcing intelligence for Amazon, Walmart, TikTok Shop, 1688, Shopee, and TEMU sellers. Turns any MCP-enabled AI agent into a Sorftime marketplace intelligence expert.",
       "description_short": "跨境电商市场情报与选品智能体。",
-      "archive": "Sorftime-Skill-sorftime-seller-agent-2026.12.08-guarded.zip",
-      "size": 908897,
-      "sha256": "11d2a0ac5452801a365ce7d7bdb5cb94b89e15645a144864b25eab80f65c70c8",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-sorftime-seller-agent-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-sorftime-seller-agent-2026.12.08.zip",
+      "size": 908595,
+      "sha256": "f5210c64bcff26bae69c4fab77d4bf8301982798f04c99614bde945b639fca66",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-sorftime-seller-agent-2026.12.08.zip"
     },
     {
       "name": "amz-fullchain-jtbd",
@@ -36,10 +36,10 @@
       "dependencies": "",
       "description": "编排 Amazon 全流程：从 JTBD 任务定义、五类行为信号、类目与竞品验证，到专利风险闸门、1688 货源、利润、关键词、Listing、图片、广告、VOC 与监控。用于需要一条链路跑完并保留证据、成本与 Go/No-Go 决策的任务。",
       "description_short": "Amazon 从 JTBD 到 Listing、广告与 VOC 的总编排。",
-      "archive": "Sorftime-Skill-amz-fullchain-jtbd-2026.12.08-guarded.zip",
-      "size": 68921,
-      "sha256": "8b5e2b9cb7fce3c1855d61ce64a74a0a5dd308999709318a77a616f7781a106e",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-fullchain-jtbd-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-fullchain-jtbd-2026.12.08.zip",
+      "size": 68655,
+      "sha256": "385bb92edd6278fb49b2ba4575a152206b46a39c6be6666e2d095ea8ba2ae85b",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-fullchain-jtbd-2026.12.08.zip"
     },
     {
       "name": "amz-offplatform-demand-radar",
@@ -49,10 +49,10 @@
       "dependencies": "",
       "description": "Use when Amazon sellers need overseas off-platform demand discovery from Reddit, forums, YouTube, TikTok, Instagram, Quora, Brave Search or exported social research files, before Amazon category/ASIN research, product selection, VOC synthesis, advertising planning or 1688 sourcing. Handles evidence grading, false-demand checks, task journeys, compensation behavior, product hypotheses and daily watchlists; it does not use Chinese social media.",
       "description_short": "从 Reddit、论坛、YouTube、TikTok 等海外站外信号发现需求。",
-      "archive": "Sorftime-Skill-amz-offplatform-demand-radar-2026.12.08-guarded.zip",
-      "size": 70889,
-      "sha256": "553595f6a6ad0df267c2c376af17c78317d582103098c518f9218382e924de0b",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-offplatform-demand-radar-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-offplatform-demand-radar-2026.12.08.zip",
+      "size": 70600,
+      "sha256": "aad6cf3483862bcbaf6503e951fea75cb55e924709c74ead5e0ea171a88c5efa",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-offplatform-demand-radar-2026.12.08.zip"
     },
     {
       "name": "amz-market-analysis",
@@ -62,10 +62,10 @@
       "dependencies": "",
       "description": "Sorftime 亚马逊市场/类目分析。当用户要分析某个类目值不值得进、竞争环境、市场容量/规模、价格带分布与甜区、品牌垄断/品牌缺口、卖家集中度、变体缺口、新品成功率、市场全景看板、竞品格局、进入策略，或说\"市场分析/类目分析/这个类目能不能做/竞争大不大/市场容量/价格带/品牌集中度/头部垄断/蓝海类目/market analysis/category research/market size/price band/brand concentration/competitive landscape/is it worth entering/niche analysis\"时使用。融合市场全景 11 维评分、价格带甜区、品牌垄断脆弱性、变体缺口、跨平台价差方法论，输出市场分析报告（容量/竞争/价格带/品牌格局/进入建议）。默认 Amazon US，支持多站点。",
       "description_short": "类目容量、竞争、价格带和品牌格局分析。",
-      "archive": "Sorftime-Skill-amz-market-analysis-2026.12.08-guarded.zip",
-      "size": 26501,
-      "sha256": "9afbfeff0e5520b5977dced7938f4c82029977d979a6175cc665c81f1342c355",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-market-analysis-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-market-analysis-2026.12.08.zip",
+      "size": 26222,
+      "sha256": "d7975f71bd66a58e462df4c2e2cb04369308f9fdcf4f433c1ea6da3866950c01",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-market-analysis-2026.12.08.zip"
     },
     {
       "name": "amz-selection",
@@ -75,10 +75,10 @@
       "dependencies": "",
       "description": "Sorftime 亚马逊选品引擎。当用户要做蓝海产品发现、爆款挖掘、季节性/节日选品、新品爆发识别、FBM转FBA机会、低评论高销量替代、poor listing 套利、隐赚指数选品、场景动作拆解、动作机会图谱，或说\"选品/找品/蓝海/爆款/爆品/季节性选品/节日选品/新品/测款/换品/找产品/动作拆解/场景拆解/动作机会/product selection/blue ocean/best seller hunting/seasonal product/holiday selection/new product burst/FBM to FBA/low review winner/product idea/action opportunity\"时使用。融合 HPI 隐赚指数、替换机会指数、新品爆发指数、季节景气指数、FBA 转换套利指数与动作机会图谱，输出候选清单、评分和 go/no-go 建议。支持 Amazon 多站点（默认 US）。",
       "description_short": "蓝海、爆款、新品和替换机会选品。",
-      "archive": "Sorftime-Skill-amz-selection-2026.12.08-guarded.zip",
-      "size": 86752,
-      "sha256": "9628519fee9c5e2fa6c518eb5fc86b357f8c0c87709e6187613a353132c6c5ab",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-selection-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-selection-2026.12.08.zip",
+      "size": 86482,
+      "sha256": "d7b85df5d654811023b21edce8935196e8b81354b3279d64fe04ce9a78088537",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-selection-2026.12.08.zip"
     },
     {
       "name": "amz-supply-chain",
@@ -88,10 +88,10 @@
       "dependencies": "",
       "description": "1688供应链找货与货源对比 Skill。支持1688找工厂/找货源、按名称/图片搜品、货源候选筛选与对比、跨平台价格差分析（Amazon vs 1688）、供应商评估与利润测算。触发词包括：找货源、找工厂、1688、供应链、sourcing、supplier、wholesale、批发价、货源对比、价格差、cross-platform gap、product sourcing、find supplier、price arbitrage、货源评估、供应商筛选、一件代发、dropshipping、MOQ、起订量。默认站点 Amazon US(domain=1)，1688 端点固定 domain=601。",
       "description_short": "1688 找货、供应商筛选和跨平台价差。",
-      "archive": "Sorftime-Skill-amz-supply-chain-2026.12.08-guarded.zip",
-      "size": 45605,
-      "sha256": "cd7219add16b923f78092f4fc04a745a0ad32925c166435a5e5ba29d859b73c1",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-supply-chain-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-supply-chain-2026.12.08.zip",
+      "size": 45328,
+      "sha256": "d753f78f74eac1ddbd790d8f0d386c017e1931b6a6a91b666f91f7cf44754bc9",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-supply-chain-2026.12.08.zip"
     },
     {
       "name": "amz-profit-calc",
@@ -101,10 +101,10 @@
       "dependencies": "",
       "description": "Sorftime 亚马逊利润测算 / 隐赚分析。当用户要算利润、算 FBA 费用、核对 Referral/FBA fee、审计库存丢损赔偿、算盈亏平衡点、做定价策略、判断隐赚指数/HPI、找轻量小而美高利润品、测算单均毛利净利、评估某 ASIN 能不能赚钱，或说\"利润测算/利润计算/FBA费用/佣金/盈亏平衡/保本销量/隐赚/隐赚指数/HPI/轻量利润/小而美/定价/毛利/净利/利润表/profit calculation/FBA fee/break-even/invisible profit/HPI/lightweight profit/pricing strategy/margin\"时使用。融合隐赚指数、轻量利润、定价位置方法论，用 ProductRequest 取真实价格/排名/费用数据，输出利润测算表（成本/费用/毛利/净利/盈亏平衡销量/隐赚评分）。默认 Amazon US，支持多站点。",
       "description_short": "FBA 费用、毛利净利、盈亏平衡和定价。",
-      "archive": "Sorftime-Skill-amz-profit-calc-2026.12.08-guarded.zip",
-      "size": 38462,
-      "sha256": "83f4f66eea3f1ba343fc4d2237d8b84d3f3a4999bf93d973ed6816e08424d0b4",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-profit-calc-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-profit-calc-2026.12.08.zip",
+      "size": 38180,
+      "sha256": "311642722bd70aa4afb764ce2f1d4ef8a5c8806cf5907621ce2f298722b9598b",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-profit-calc-2026.12.08.zip"
     },
     {
       "name": "amz-cpc-keywords",
@@ -114,10 +114,10 @@
       "dependencies": "",
       "description": "Sorftime 亚马逊 CPC 关键词词库构建。基于 Sorftime 数据构建全量关键词词库，4 分类打标（核心词/长尾词/场景词/痛点词，每类≥200词），支持流量词反查、搜索词拓展、关键词竞争度分析，输出含搜索量/CPC出价/竞争度评分的词库（每类 Top20 展示+全量列表）。当用户要构建关键词词库、做CPC关键词、关键词研究、关键词分类打标、关键词拓展、流量词反查、竞品关键词分析、关键词竞争度分析，或说\"关键词词库/CPC关键词/关键词研究/关键词分类/关键词拓展/流量词反查/竞品关键词/关键词竞争度/keyword research/keyword library/keyword expansion/CPC keywords/long-tail keywords/reverse ASIN lookup/competitor keywords/keyword competition/keyword taxonomy/亚马逊关键词/amazon keyword research/关键词打标/核心词长尾词场景词痛点词\"时使用。默认 Amazon US，支持多站点。",
       "description_short": "关键词词库、反查、分类和竞争度。",
-      "archive": "Sorftime-Skill-amz-cpc-keywords-2026.12.08-guarded.zip",
-      "size": 37670,
-      "sha256": "75b82db8ca2aa5fe0450c328cf8f68356f03633ef9dbd808e42bdec5537728c4",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-cpc-keywords-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-cpc-keywords-2026.12.08.zip",
+      "size": 37389,
+      "sha256": "c60fa153bb621ab6a814d7f40d4c95ded716e070e087db7b3a06ad4150f7e7f5",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-cpc-keywords-2026.12.08.zip"
     },
     {
       "name": "amz-listing-creator",
@@ -127,10 +127,10 @@
       "dependencies": "",
       "description": "Sorftime 亚马逊 Listing 创作与优化。基于 Sorftime 数据生成标题/五点/描述/后台关键词，融合 A9+COSMO 算法优化、FABE 文案框架、8 维度质量评分、Amazon 官方最新政策快照、Listing Compliance Auditor、禁用声明/联系方式/缺失属性检查和合规闸门。当用户要创建listing、写listing、优化listing、写标题五点描述、生成后台关键词、做listing评分诊断、改写listing，或说\"创建listing/写listing/listing优化/listing创作/标题五点描述/后台关键词/listing评分/listing audit/create listing/optimize listing/listing copy/bullet points/product description/backend keywords/keyword coverage/A9 optimization/COSMO algorithm/listing scoring/写标题/写五点/写描述/listing改写/listing诊断/竞品对比优化/关键词覆盖检查/亚马逊listing/amazon listing copy/Listing政策/官方合规\"时使用。默认 Amazon US，支持多站点。",
       "description_short": "标题、五点、描述和后台关键词创作。",
-      "archive": "Sorftime-Skill-amz-listing-creator-2026.12.08-guarded.zip",
-      "size": 51458,
-      "sha256": "e92fe6f317cec55c5b05f9509aa7ded8c2dd566fdfa5b048ad5233b7edc2ddd5",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-listing-creator-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-listing-creator-2026.12.08.zip",
+      "size": 51179,
+      "sha256": "48f869458b3c64071d13dc7da026ed0c2cd20e99fb2251e967014d0ed3d9d2a6",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-listing-creator-2026.12.08.zip"
     },
     {
       "name": "ecommerce-visual-copywriting",
@@ -140,10 +140,10 @@
       "dependencies": "",
       "description": "将商品资料、包装与资质、目标平台、目标人群和视觉参考转成可直接执行的电商视觉方案，包括转化策略、Campaign Style Lock、主图/详情页/Listing/A+ Storyboard、图内文案、设计说明、生图 Prompt、证据与合规审查。适用于淘宝、天猫、京东、拼多多、抖音小店，以及 Amazon、Shopify、TikTok Shop、Temu、Shopee、Lazada 等电商场景；当用户提到主图、详情页、Listing、A+、商品卖点、视觉脚本、图片规划、图内文案、生图 Prompt、点击率/转化率、平台合规、广告法审查、设计师执行稿或跨境商品本地化时使用。不得编造资质、数据、销量、评价、认证或功效；涉及当前平台规则或高风险合规结论时优先核验官方最新来源。",
       "description_short": "主图、详情页、A+ 和视觉文案方案。",
-      "archive": "Sorftime-Skill-ecommerce-visual-copywriting-2026.12.08-guarded.zip",
-      "size": 36286,
-      "sha256": "34944c6080062824c374894150d7ad129bb3a5dd22754a138e207c1a61d78359",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-ecommerce-visual-copywriting-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-ecommerce-visual-copywriting-2026.12.08.zip",
+      "size": 35986,
+      "sha256": "8b916565543ae6249ea4b203ff8bb27d56299815b86dc83b7796193b7179f61f",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-ecommerce-visual-copywriting-2026.12.08.zip"
     },
     {
       "name": "amz-image-creator",
@@ -153,10 +153,10 @@
       "dependencies": "",
       "description": "Sorftime 数据驱动的亚马逊电商图片创作。用 VOC/评论/关键词/用户场景/Q&A 等数据洞察指导图片内容和卖点呈现，生成主图/A+图片/社媒图，融合 GPT-Image-2 25 套场景模板、Sorftime 市场数据和 Amazon 官方图片政策快照。当用户要做图、设计主图、做A+图片、社媒图、产品图片、电商图片、listing图片、白底图、场景图，或说\"做图/主图设计/A+图片/社媒图/产品图片/图片设计/电商图片/listing图片/白底图/场景图/image generation/e-commerce image/product photography/hero image/A+ content image/social media image/lifestyle image/infographic/flat lay/亚马逊主图/amazon product image/图片提示词/image prompt/data-driven image/VOC图片/图片政策/图片合规\"时使用。默认 Amazon US，支持多站点。",
       "description_short": "基于 VOC 与关键词的 Amazon 图片创作。",
-      "archive": "Sorftime-Skill-amz-image-creator-2026.12.08-guarded.zip",
-      "size": 33129,
-      "sha256": "ed13b2611a22c6f914404d8552bd9218d58f6ad91082b229de4a40d0b575afbb",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-image-creator-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-image-creator-2026.12.08.zip",
+      "size": 32848,
+      "sha256": "9f88a8c261ed2d82c98afce04c623b27f13de391c0aa0431f48f97f6b42ea762",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-image-creator-2026.12.08.zip"
     },
     {
       "name": "product-shots-main-image",
@@ -166,10 +166,10 @@
       "dependencies": "",
       "description": "Designs Amazon-compliant main product images and the 7 secondary image types (Infographic / Multi-angle / Detail Shot / Lifestyle / Variants / What''s in Box / Size Reference) — with platform-mandatory main-image rules, conversion-rate-tuned secondary types per product category, and multi-image consistency anchored to the main image URL. Use when the user says \"Amazon main image\", \"亚马逊主图\", \"product main image\", \"white background product image\", \"Amazon listing image\", \"亚马逊副图\", \"secondary images\", \"product carousel images\", or any request for the 1:1 product image suite that lives on the Amazon detail page carousel. For A+ Content / detail-page modules (21:9 Hero Banner and 3:2 module layouts), see the `product-shots-detail-page` skill.",
       "description_short": "Amazon 主图和副图规范与设计。",
-      "archive": "Sorftime-Skill-product-shots-main-image-2026.12.08-guarded.zip",
-      "size": 33721,
-      "sha256": "5e7bbbc26b448a2f0aad25b4e9f75702c0614bd958863082faecf2d75e2a581a",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-product-shots-main-image-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-product-shots-main-image-2026.12.08.zip",
+      "size": 33365,
+      "sha256": "8181aa145510d3e2e6b1f7329aa5ffcd6206b33c46019484efd08712e9b24a23",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-product-shots-main-image-2026.12.08.zip"
     },
     {
       "name": "product-shots-detail-page",
@@ -179,10 +179,10 @@
       "dependencies": "",
       "description": "Designs Amazon A+ Content (formerly Enhanced Brand Content) — the 8 module suite that appears below the standard product carousel for Brand Registered sellers. Covers Hero Banner (21:9 / 2388×1024), Pain Points / Selling Points / Technology / Data / How-to-Use / Variants (3:2 / 1536×1024), and Endorsement (21:9), with mobile safe-area rule, 30pt text floor, and cross-module consistency anchored to the main image URL. Use when the user says \"A+ page\", \"A+ content\", \"Amazon A+\", \"Brand Content\", \"Enhanced Brand Content\", \"亚马逊详情页\", \"A+ 详情页\", \"21:9 banner\", \"Hero Banner\", \"Amazon detail page module\", or any request for the brand-registered detail-page module suite. For the 1:1 main image and carousel secondary images, see the `product-shots-main-image` skill.",
       "description_short": "Amazon A+ 页面模块与详情页设计。",
-      "archive": "Sorftime-Skill-product-shots-detail-page-2026.12.08-guarded.zip",
-      "size": 27020,
-      "sha256": "5cd6f8d959ab297c9662463792119eaa044af132e7c0e8c3c98e39868a65f308",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-product-shots-detail-page-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-product-shots-detail-page-2026.12.08.zip",
+      "size": 26654,
+      "sha256": "da251fd832c83f409a2fe273eb2403f131822cf5708d4c1f56c070f18c1aa26f",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-product-shots-detail-page-2026.12.08.zip"
     },
     {
       "name": "product-shots-image-gen",
@@ -192,10 +192,10 @@
       "dependencies": "",
       "description": "Unified image-generation engine for the product-shots ecosystem. Dispatches to the right model family (OpenAI gpt-image-2 / Gemini gemini-3-pro-image-preview Nano Banana Pro) with one parameterised script for text-to-image and image-to-image. Primary backend: OmniMaaS / Cloubic gateway (https://api.omnimaas.com/v1); also supports any OpenAI-SDK-compatible gateway via fallback env vars. Auto-resizes oversized reference images to prevent edge-proxy timeouts. Use when the user says \"generate an image\", \"make a picture\", \"create a visual\", \"render this\", \"edit this image\", \"做一张图\", \"生成图片\", \"改这张图\" — or when invoked as the image-generation backend by another product-shots skill (main-image / detail-page / ad-creative / social-post / multi-angle). NOT a creative-direction skill: takes a prompt + optional reference images, returns a file path.",
       "description_short": "产品图生成与严格保产品编辑。",
-      "archive": "Sorftime-Skill-product-shots-image-gen-2026.12.08-guarded.zip",
-      "size": 41203,
-      "sha256": "a4ed4624d621aef0c7229edecd66a690ea5703a093a39932ca7acaa97365ad31",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-product-shots-image-gen-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-product-shots-image-gen-2026.12.08.zip",
+      "size": 40848,
+      "sha256": "f86ab81ac02ddabd09d74a5dbbed6662072d13ae4ab58ba9fb6f2131cfe16230",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-product-shots-image-gen-2026.12.08.zip"
     },
     {
       "name": "amz-ad-planning",
@@ -205,10 +205,10 @@
       "dependencies": "",
       "description": "Sorftime 纯数据驱动的亚马逊广告规划。仅基于 Sorftime 关键词数据（搜索量/竞争度/相关性/CPC出价区间）做广告决策，设计活动结构、预算分配、出价策略、广告组规划、自动/手动广告组合、Search Term Report 四桶优化和否定策略；没有真实广告报告时不得伪造优化结论。当用户要做广告规划、广告投放方案、广告预算分配、广告出价策略、广告组规划、否定关键词策略、SP/SB/SD广告组合、自动手动广告搭配，或说\"广告规划/广告投放方案/广告预算分配/广告出价策略/广告组规划/否定关键词/SP广告/SB广告/SD广告/自动广告手动广告/ad planning/advertising strategy/budget allocation/bidding strategy/ad campaign structure/negative keywords/auto manual ads/PPC planning/amazon ads/亚马逊广告/广告结构设计/广告活动规划/广告否定词\"时使用。默认 Amazon US，支持多站点。",
       "description_short": "关键词分组、广告结构、预算和出价规划。",
-      "archive": "Sorftime-Skill-amz-ad-planning-2026.12.08-guarded.zip",
-      "size": 57107,
-      "sha256": "24a937076f00b939e7e763e35f02e05f674cb9eaeab0657e71685994cf086768",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-ad-planning-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-ad-planning-2026.12.08.zip",
+      "size": 56841,
+      "sha256": "abd371fb2374106af7b4917158b4a435ab30caa8b330adac5f7f4fed8055036a",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-ad-planning-2026.12.08.zip"
     },
     {
       "name": "amz-voc-analysis",
@@ -218,10 +218,10 @@
       "dependencies": "",
       "description": "Amazon VOC（Voice of Customer）客户声音分析 Skill。支持评论批量分析、差评痛点挖掘、好评卖点提取、Q&A/Alexa 问题意图挖掘、Listing/A+ 反哺、买家使用场景需求提取、多查询 Reddit/Quora 社媒研究、评论树、情感/方面/愿望分析、外部社媒 JSON / CSV 导入、负面评论替换机会识别、产品改进建议与卖点提炼。触发词包括：评论分析、差评分析、VOC、客户声音、Reddit、Quora、review analysis、negative reviews、pain point、痛点挖掘、卖点提取、selling point、Q&A分析、Ask Alexa、买家需求、customer voice、Reddit舆情、社媒监控、social listening、review mining、竞品评论、差评关键词、改进建议、product improvement、listing优化素材。默认站点 Amazon US(domain=1)。",
       "description_short": "评论、Q&A、差评痛点和买家声音分析。",
-      "archive": "Sorftime-Skill-amz-voc-analysis-2026.12.08-guarded.zip",
-      "size": 86957,
-      "sha256": "c07e58a6cd3e88a58ee990f1dfad38d481462730af330115af9aa16b0c052508",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-voc-analysis-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-voc-analysis-2026.12.08.zip",
+      "size": 86678,
+      "sha256": "34ee58f5d0bea65760833e2cadeec2b866766ca2b0f483a2c2f711d2f8d0dd14",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-voc-analysis-2026.12.08.zip"
     },
     {
       "name": "amz-competitor-monitor",
@@ -231,10 +231,10 @@
       "dependencies": "",
       "description": "Amazon 竞品监控与盯盘 Skill。支持 ASIN 深度拆解、Seller Health Triage、Listing 压制/Buy Box/库存/搜索可见性/产品身份诊断、价格/销量/Bsr 排名监控、盯盘日报、流量结构反查、关键词排名反查、竞品关键词重叠分析、跟卖(Hijacker)监控、Best Seller 榜单监控。触发词包括：竞品分析、竞品监控、盯盘、daily report、竞品拆解、competitor analysis、deep dive ASIN、流量结构、traffic structure、关键词反查、keyword reverse、跟卖监控、hijacker、Best Seller 监控、BSR monitor、价格监控、price tracking、销量监控、sales monitoring、竞品日报、competitor report、关键词排名监控、keyword ranking。默认站点 Amazon US(domain=1)。",
       "description_short": "竞品、BSR、关键词、跟卖和价格监控。",
-      "archive": "Sorftime-Skill-amz-competitor-monitor-2026.12.08-guarded.zip",
-      "size": 37261,
-      "sha256": "39d963da1036c2f99656c0a7b207bf5837a99992ee748b2a1a977eea7985f97a",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-competitor-monitor-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-amz-competitor-monitor-2026.12.08.zip",
+      "size": 36981,
+      "sha256": "f697e8a8085566cc7a6af10534291008271e4c29b60fb24cf2ad055b78f6fc8c",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-amz-competitor-monitor-2026.12.08.zip"
     },
     {
       "name": "sorftime-patent-risk",
@@ -244,10 +244,10 @@
       "dependencies": "",
       "description": "在 Amazon/跨境选品、上架、改款或投诉前，用 Sorftime 专利接口做外观设计专利与关键词专利初筛，输出风险分级、证据和下一步。仅作商业风险筛查，不替代律师检索、权利要求分析或 FTO 法律意见。",
       "description_short": "外观专利与关键词专利风险初筛。",
-      "archive": "Sorftime-Skill-sorftime-patent-risk-2026.12.08-guarded.zip",
-      "size": 44656,
-      "sha256": "bba123096413efb50ab0220ef29868c6d58c0d2e4f77ef8e98cd86b0de769be2",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-sorftime-patent-risk-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-sorftime-patent-risk-2026.12.08.zip",
+      "size": 44376,
+      "sha256": "875f3a6984c39a1cfe1635d63067d9a01be2a33f3bffff312015e89744ba8487",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-sorftime-patent-risk-2026.12.08.zip"
     },
     {
       "name": "walmart-fullchain",
@@ -257,10 +257,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "Walmart 全链路编排与模块路由。",
       "description_short": "Walmart 十段全链路的阶段、闸门和模块路由。",
-      "archive": "Sorftime-Skill-walmart-fullchain-2026.12.08-guarded.zip",
-      "size": 350765,
-      "sha256": "966baf0e6a9c73f092cd3efad66fc939e6ebbb839129e6bd36880f1c77a89946",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-fullchain-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-fullchain-2026.12.08.zip",
+      "size": 350523,
+      "sha256": "f70d51780a70782cf98a78e1e5ed7793e8b0ffed756058c430714339a43f3192",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-fullchain-2026.12.08.zip"
     },
     {
       "name": "walmart-selection",
@@ -270,10 +270,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛美国站动作拆解选品：用户任务、场景、约束、动作链、friction、产品机会和 Go/No-Go。",
       "description_short": "用用户任务、动作链和补偿行为做选品。",
-      "archive": "Sorftime-Skill-walmart-selection-2026.12.08-guarded.zip",
-      "size": 8314,
-      "sha256": "b689d2d635b72f8aa77fcef08fdce99a9e7e30ae6dc9fc78355823dd64a7089c",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-selection-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-selection-2026.12.08.zip",
+      "size": 8077,
+      "sha256": "47140c71cb653affaf9b0e4eea8524966edd46542db26e39563e6be39fd0ade5",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-selection-2026.12.08.zip"
     },
     {
       "name": "walmart-market-analysis",
@@ -283,10 +283,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛类目容量、价格带、品牌集中度、1P/WFS、评论门槛和竞品格局分析。",
       "description_short": "类目容量、价格带、品牌和 1P/WFS 分析。",
-      "archive": "Sorftime-Skill-walmart-market-analysis-2026.12.08-guarded.zip",
-      "size": 8333,
-      "sha256": "3a5157265423785a72ae5da44f8bb456d51e77bcf5376b1383871590f9bb5875",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-market-analysis-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-market-analysis-2026.12.08.zip",
+      "size": 8075,
+      "sha256": "a51d57129d0ff755fd532f6479954f44f0878571647aaf54a9433a7c9cb928fe",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-market-analysis-2026.12.08.zip"
     },
     {
       "name": "walmart-supply-chain",
@@ -296,10 +296,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛产品 1688/工厂找货、MOQ、FOB、包装尺寸、头程和供应商可复现性分析。",
       "description_short": "1688 找货、MOQ、包装、头程与供应商验证。",
-      "archive": "Sorftime-Skill-walmart-supply-chain-2026.12.08-guarded.zip",
-      "size": 8241,
-      "sha256": "ec33c3afd41c9d7750e06f41b1c70dd7024e5a0bb10122666ee5b4c92dacfce2",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-supply-chain-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-supply-chain-2026.12.08.zip",
+      "size": 7987,
+      "sha256": "cf533c354f9caa666429274d7361b3f9192119df82b8d3875ab927930bb95c24",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-supply-chain-2026.12.08.zip"
     },
     {
       "name": "walmart-profit-calc",
@@ -309,10 +309,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛 WFS、Referral、采购、头程、退货和仓储利润测算。",
       "description_short": "WFS、Referral、采购和头程利润测算。",
-      "archive": "Sorftime-Skill-walmart-profit-calc-2026.12.08-guarded.zip",
-      "size": 8194,
-      "sha256": "0ca89a557b575d0db22b4d03fef7ccf7efedf6f98562e017d491f820f4ee4fd8",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-profit-calc-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-profit-calc-2026.12.08.zip",
+      "size": 7938,
+      "sha256": "3818648c86b242048b3b16112b660e6e052ca29bdb85fc54743ea003ea6ace49",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-profit-calc-2026.12.08.zip"
     },
     {
       "name": "walmart-patent-risk",
@@ -322,10 +322,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛产品外观图搜、关键词专利初筛、合规分类、风险闸门和改款建议。",
       "description_short": "外观与关键词专利初筛和合规闸门。",
-      "archive": "Sorftime-Skill-walmart-patent-risk-2026.12.08-guarded.zip",
-      "size": 8359,
-      "sha256": "ebc6adabb1b84059436232fca0bb3b04e5d30e829329c37dcbd04b7a0ce07a45",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-patent-risk-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-patent-risk-2026.12.08.zip",
+      "size": 8102,
+      "sha256": "c42e90e368a7f9525008f2bd7abfe499845aec8ea768a9e9da0ee5166380b447",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-patent-risk-2026.12.08.zip"
     },
     {
       "name": "walmart-keywords",
@@ -335,10 +335,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛关键词研究、反查、四类词库、场景/痛点语言和 Listing 映射。",
       "description_short": "关键词研究、反查、分类和 Listing 映射。",
-      "archive": "Sorftime-Skill-walmart-keywords-2026.12.08-guarded.zip",
-      "size": 8159,
-      "sha256": "3fbbe1723eb178c2a1799015220f301f49c43615bffa14bf149637b134646477",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-keywords-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-keywords-2026.12.08.zip",
+      "size": 7901,
+      "sha256": "b640336d1c116b5390caa22dd4f989810763e89b83a5f16daba89ccc69ebc1d7",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-keywords-2026.12.08.zip"
     },
     {
       "name": "walmart-listing-creator",
@@ -348,10 +348,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛 Listing 标题、Key Features、描述、属性和 Rich Media 文案。",
       "description_short": "标题、Key Features、描述和属性文案。",
-      "archive": "Sorftime-Skill-walmart-listing-creator-2026.12.08-guarded.zip",
-      "size": 8320,
-      "sha256": "6c6b435c9cd366a967d5a9d29a4811e8c57ccca5807357d58720a8ac0b1ecd08",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-listing-creator-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-listing-creator-2026.12.08.zip",
+      "size": 8065,
+      "sha256": "e95741c62e6ae91f11e00e91dcc89f2b2275af284abc208de01601509b6f1350",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-listing-creator-2026.12.08.zip"
     },
     {
       "name": "walmart-image-creator",
@@ -361,10 +361,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛主图、场景图、信息图、包装图和 Rich Media 视觉脚本。",
       "description_short": "主图、场景图、信息图和 Rich Media 脚本。",
-      "archive": "Sorftime-Skill-walmart-image-creator-2026.12.08-guarded.zip",
-      "size": 8239,
-      "sha256": "57874516af81adc08e5b437c561d72d17980a676dd3a75f09ff8350f85234417",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-image-creator-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-image-creator-2026.12.08.zip",
+      "size": 7982,
+      "sha256": "e0a664c3565c4da076f70a74ec66d79e780fc9a2e2cea0474c88cabc84a9f563",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-image-creator-2026.12.08.zip"
     },
     {
       "name": "walmart-ad-planning",
@@ -374,10 +374,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛相对投放优先级、活动结构、预算带和否定策略；没有 CPC 时不虚构出价。",
       "description_short": "相对投放优先级、结构和预算带。",
-      "archive": "Sorftime-Skill-walmart-ad-planning-2026.12.08-guarded.zip",
-      "size": 8208,
-      "sha256": "9ca41354e0ac9d239c3593c32a7381e28a3c2879ff4b37adf97cf11f1e512390",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-ad-planning-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-ad-planning-2026.12.08.zip",
+      "size": 7953,
+      "sha256": "2b395dcf11d8e6a5e98a408a85b56c8c7624d0c73ab4847b733805311b19c4f3",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-ad-planning-2026.12.08.zip"
     },
     {
       "name": "walmart-voc-monitor",
@@ -387,10 +387,10 @@
       "dependencies": "需要单独安装 `walmart-chain-v2-tag >= 2.3.2`；12.7 源包未包含核心包。",
       "description": "沃尔玛评论/VOC、社媒 VOC、价格/库存/卖家/履约变化监控和反馈回流。",
       "description_short": "VOC、社媒舆情和价格库存监控。",
-      "archive": "Sorftime-Skill-walmart-voc-monitor-2026.12.08-guarded.zip",
-      "size": 8244,
-      "sha256": "db797fc3368ebed0756b57afdff0388e289edd5163eb84296a349fe3360a04d8",
-      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-voc-monitor-2026.12.08-guarded.zip"
+      "archive": "Sorftime-Skill-walmart-voc-monitor-2026.12.08.zip",
+      "size": 7991,
+      "sha256": "44ef188a6fe4ebfdd96cd8f91e4ef1c765280d228c80d709809ea1eb1d018282",
+      "download_url": "https://github.com/winniewinnie-tt/amazon-walmart-seller-skills/releases/latest/download/Sorftime-Skill-walmart-voc-monitor-2026.12.08.zip"
     }
   ]
 }
